@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+venv_fresh/
+.env
+
+# Data and Models (Too large for GitHub)
+data/
+models/
+outputs/*.png
+outputs/*.csv
+outputs/*.txt
+
+# Brain/Logs
+.gemini/
+brain/
+
+# OS
+.DS_Store
+Thumbs.db
